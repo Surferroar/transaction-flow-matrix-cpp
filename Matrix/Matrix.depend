@@ -1,0 +1,15 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\bryan\downloads\c++\matrix\main.cpp
+	<iostream>
+
+1797773180 source:c:\users\bryan\downloads\c++\matrix\matrix.cpp
+	"MATRIX.h"
+
+1797773142 c:\users\bryan\downloads\c++\matrix\matrix.h
+
+1797773275 source:c:\users\bryan\downloads\c++\matrix\sll.cpp
+	"SLL.h"
+
+1797773252 c:\users\bryan\downloads\c++\matrix\sll.h
+	<iostream>
+
